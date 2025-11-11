@@ -1,0 +1,40 @@
+# 🔒 Gevoelige bestanden
+.env
+*.env
+.streamlit/secrets.toml
+
+# ⚙️ PyCharm en systeembestanden
+.idea/
+.vscode/
+.DS_Store
+
+# 🐍 Python-cache en tijdelijke bestanden
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# 📦 Virtuele omgeving (venv)
+.venv/
+env/
+venv/
+
+# 📊 Data / exports (indien aanwezig)
+*.csv
+*.xlsx
+*.json
+*.db
+
+# 🧾 Backups en tijdelijke mappen
+*.bak
+*.tmp
+*.swp
+
+# 🚀 Streamlit cache
+.streamlit/cache/
+.streamlit/config.toml
+
+# 🗺️ Extra: lokale assets en secrets
+assets/
